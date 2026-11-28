@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Join the Lomé Chamber of Commerce, connect with local businesses, explore business opportunities, and grow your professional network in Togo.">
+    <meta name="author" content="Jeshurun Salami">
+
+    <meta property="og:title" content="Chamber of Commerce | Join Page">
+    <meta property="og:description" content="Join local businesses and organizations in our community.">
+    <meta property="og:image" content="https://jeshurunsalami-tech.github.io/wdd231/chamber/images/social-preview.jpg">
+    <meta property="og:url" content="https://jeshurunsalami-tech.github.io/wdd231/chamber/join.html">
+    <meta property="og:type" content="website">
+
+    <title>Join Page | Chamber of Commerce</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@100;400&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital@0;1&family=Ubuntu&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="" defer></script>
+    <script src="" defer></script>
+    <script src="" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Togo Chamber of Commerce Logo">
+                <span>Chamber of Commerce</span>
+            </div>
+
+            <button class="menu-button" id="menu-button">
+                ☰
+            </button>
+
+            <nav id="primary-navigation" class="navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="join-page">
+            <section class="join-form">
+
+                <form method="get" action="thankyou.html">
+
+                    <label for="firstName">
+                        First Name
+                        <input type="text" id="firstName" name="firstName" title="Enter your first name"
+                            autocomplete="given-name" placeholder="Enter your first name" required>
+                    </label>
+
+                    <label for="lastName">
+                        Last Name
+                        <input type="text" id="lastName" name="lastName" title="Enter your last name"
+                            autocomplete="family-name" placeholder="Enter your last name" required>
+                    </label>
+
+                    <label for="organizationTitle">
+                        Organizational Title
+                        <input type="text" id="organizationTitle" name="organizationTitle"
+                            title="Enter your organizational title" autocomplete="organization-title"
+                            pattern="[A-Za-z -]{7,}" placeholder="Enter your organizational title">
+                    </label>
+
+                    <label for="email">
+                        Email Address
+                        <input type="email" id="email" name="email" title="Enter your email address"
+                            autocomplete="email" placeholder="example@email.com" required>
+                    </label>
+
+                    <label for="mobilePhone">
+                        Mobile Phone Number
+                        <input type="tel" id="mobilePhone" name="mobilePhone" title="Enter your mobile phone number"
+                            autocomplete="tel" placeholder="Enter your mobile phone number" required>
+                    </label>
+
+                    <label for="organization">
+                        Business/Organization Name
+                        <input type="text" id="organization" name="organization"
+                            title="Enter your business or organization name" autocomplete="organization"
+                            placeholder="Enter your business name" required>
+                    </label>
+
+                    <label for="membershipLevel">
+                        Membership Level
+                        <select id="membershipLevel" name="membershipLevel" title="Select a membership level" required>
+                            <option value="" disabled selected>Select a membership level</option>
+                            <option value="np">NP Membership</option>
+                            <option value="bronze">Bronze Membership</option>
+                            <option value="silver">Silver Membership</option>
+                            <option value="gold">Gold Membership</option>
+                        </select>
+                    </label>
+
+                    <label for="description">
+                        Business/Organization Description
+                        <textarea id="description" name="description" title="Describe your business or organization"
+                            placeholder="Describe your business or organization"></textarea>
+                    </label>
+
+                    <input type="hidden" name="timestamp" id="timestamp">
+
+                    <button type="submit">Submit Membership Application</button>
+
+                </form>
+
+            </section>
+
+            <section class="membership-cards">
+
+                <div class="membership-card">
+                    <h2>NP Membership</h2>
+                    <a href="#np-modal">Learn More</a>
+                </div>
+
+                <div class="membership-card">
+                    <h2>Bronze Membership</h2>
+                    <a href="#bronze-modal">Learn More</a>
+                </div>
+
+                <div class="membership-card">
+                    <h2>Silver Membership</h2>
+                    <a href="#silver-modal">Learn More</a>
+                </div>
+
+                <div class="membership-card">
+                    <h2>Gold Membership</h2>
+                    <a href="#gold-modal">Learn More</a>
+                </div>
+
+                <dialog id="np-modal">
+                    <h2>NP Membership Benefits</h2>
+                    <p>Free membership for non-profit organizations.</p>
+                    <button class="close-modal">❌</button>
+                </dialog>
+
+                <dialog id="bronze-modal">
+                    <h2>Bronze Membership Benefits</h2>
+                    <p>Access to selected special events and training opportunities.</p>
+                    <button class="close-modal">❌</button>
+                </dialog>
+
+                <dialog id="silver-modal">
+                    <h2>Silver Membership Benefits</h2>
+                    <p>Access to special events, training opportunities, and event discounts.</p>
+                    <button class="close-modal">❌</button>
+                </dialog>
+
+                <dialog id="gold-modal">
+                    <h2>Gold Membership Benefits</h2>
+                    <p>Access to special events, training, event discounts, and advertising opportunities.</p>
+                    <button class="close-modal">❌</button>
+                </dialog>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-information">
+                <h2>Chamber of Commerce</h2>
+
+                <address>
+                    <p>Hédzranawoé</p>
+                    <p>Lomé, Togo</p>
+                    <p>Email: jeshurunsalami@gmail.com</p>
+                    <p>Phone: +228 98 16 15 30</p>
+                </address>
+            </div>
+
+            <div class="social-media">
+                <a href="https://www.youtube.com/channel/UChOFQljyynKxDCLn1qlVDPA" aria-label="Youtube">
+                    <img src="images/youtube-icon.svg" alt="Youtube Logo">
+                </a>
+
+                <a href="https://www.facebook.com/09.jeshurun.s" aria-label="Facebook">
+                    <img src="images/facebook-icon.svg" alt="Facebook Logo">
+                </a>
+
+                <a href="https://www.linkedin.com/in/jeshurun-salami-6239023a9/" aria-label="LinkedIn">
+                    <img src="images/linkedin-icon.svg" alt="LinkedIn Logo">
+                </a>
+            </div>
+
+            <div class="development-information">
+                <p>WDD 231 Class Project</p>
+
+                <p>Jeshurun Salami</p>
+
+                <p>
+                    &copy; <span id="current-year"></span>
+                    Chamber of Commerce
+                </p>
+
+                <p>
+                    Last Modification:
+                    <span id="last-modification"></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
