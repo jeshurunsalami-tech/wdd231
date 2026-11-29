@@ -500,7 +500,7 @@
     .join-form {
         padding: 1.5rem;
         border: 1px solid #ccc;
-        border-radius: 8px;
+        border-radius: 10px;
     }
 
     .join-form form {
@@ -535,16 +535,23 @@
 
     .join-form textarea {
         min-height: 120px;
-        resize: vertical;
+        resize: none;
     }
 
     .join-form button {
         padding: 0.9rem;
+        margin: 1rem 0;
         border: none;
         border-radius: 5px;
         cursor: pointer;
         font: inherit;
         font-weight: bold;
+        background-color: var(--border-color);
+    }
+
+    .join-form button:hover {
+        background-color: var(--secondary-color);
+        color: var(--text-color);
     }
 
     /* Membership Cards */
@@ -560,6 +567,40 @@
         border: 1px solid #ccc;
         border-radius: 8px;
         text-align: center;
+        background-color: var(--card-background);
+    }
+
+    /*Membership card animation*/
+    @keyframes card-animation {
+        from {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .membership-card {
+        animation: card-animation 2s ease both;
+    }
+
+    .membership-card:nth-child(1) {
+        animation-delay: 0.4s;
+    }
+
+    .membership-card:nth-child(2) {
+        animation-delay: 0.7s;
+    }
+
+    .membership-card:nth-child(3) {
+        animation-delay: 1s;
+    }
+
+    .membership-card:nth-child(4) {
+        animation-delay: 1.3s;
     }
 
     .membership-card h2 {
@@ -569,6 +610,10 @@
     .membership-card a {
         display: inline-block;
         margin-top: 0.5rem;
+        padding: 0.5rem;
+        border-radius: 5px;
+        color: var(--text-color);
+        background-color: var(--secondary-color);
     }
 
     /* Membership Modals */
@@ -597,9 +642,67 @@
         right: 0.7rem;
         border: none;
         background: none;
-        color: red;
+        color: var(--border-color);
         font-size: 1.2rem;
         cursor: pointer;
+    }
+
+
+    /*================
+        Thank You Page
+    ================*/
+
+    .thank-you {
+        max-width: 1000px;
+        margin: 3rem auto;
+        padding: 2.5rem;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        background-color: var(--card-background);
+    }
+
+    .thank-you h1 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        color: var(--primary-color);
+    }
+
+    .thank-you>p {
+        text-align: center;
+        font-size: 1.1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .thank-you h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        color: var(--primary-color);
+    }
+
+    /* Submitted Information */
+
+    .submission-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.2rem;
+    }
+
+    .submission-details p {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1rem;
+        margin: 0;
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        background-color: var(--background-color);
+        font-weight: bold;
+    }
+
+    .submission-details span {
+        font-weight: normal;
+        overflow-wrap: anywhere;
     }
 
 }
