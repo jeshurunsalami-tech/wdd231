@@ -647,6 +647,10 @@
         cursor: pointer;
     }
 
+    dialog {
+        margin: auto;
+    }
+
 
     /*================
         Thank You Page
