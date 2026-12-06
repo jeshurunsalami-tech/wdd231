@@ -100,7 +100,8 @@
     }
 
     .place-card img {
-        width: 300px;
+        width: 100%;
+        max-width: 300px;
         height: 200px;
         object-fit: cover;
     }
@@ -121,9 +122,4 @@
         grid-area: button;
     }
 
-
-    .place-card img:hover {
-        transform: scale(1.05);
-        transition: transform 0.3s ease;
-    }
 }
