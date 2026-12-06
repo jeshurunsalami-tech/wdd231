@@ -752,6 +752,38 @@
         gap: 1.5rem;
     }
 
+    .place-card:nth-child(1) {
+        grid-area: place1;
+    }
+
+    .place-card:nth-child(2) {
+        grid-area: place2;
+    }
+
+    .place-card:nth-child(3) {
+        grid-area: place3;
+    }
+
+    .place-card:nth-child(4) {
+        grid-area: place4;
+    }
+
+    .place-card:nth-child(5) {
+        grid-area: place5;
+    }
+
+    .place-card:nth-child(6) {
+        grid-area: place6;
+    }
+
+    .place-card:nth-child(7) {
+        grid-area: place7;
+    }
+
+    .place-card:nth-child(8) {
+        grid-area: place8;
+    }
+
     .place-card {
         display: grid;
         grid-template-columns: 1fr 2fr;
@@ -764,6 +796,7 @@
         padding: 1rem;
         border: 1px solid #ccc;
         border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
         background-color: var(--card-background);
     }
 
@@ -785,6 +818,7 @@
     .place-card address {
         grid-area: address;
         color: var(--text-color);
+        font-style: italic;
         border-bottom: solid 1px var(--text-color);
     }
 
