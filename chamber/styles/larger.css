@@ -710,3 +710,96 @@
     }
 
 }
+
+
+/* ==================
+    Discover Page 
+==================*/
+@media screen and (min-width: 1025px) {
+
+    .discover {
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .discover h1 {
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .discover>p {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 0 2rem;
+        font-size: 1.5rem;
+    }
+
+    #visit-message {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 1rem;
+        font-size: 1.3rem;
+    }
+
+    #places-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "place1 place2"
+            "place3 place4"
+            "place5 place6"
+            "place7 place8";
+        gap: 1.5rem;
+    }
+
+    .place-card {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas:
+            "title title"
+            "image address"
+            "image description"
+            "button button";
+        gap: 1rem;
+        padding: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background-color: var(--card-background);
+    }
+
+    .place-card h2 {
+        grid-area: title;
+    }
+
+    .place-card figure {
+        grid-area: image;
+        margin: 0;
+    }
+
+    .place-card img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .place-card address {
+        grid-area: address;
+        color: var(--text-color);
+        border-bottom: solid 1px var(--text-color);
+    }
+
+    .place-card p {
+        grid-area: description;
+        color: var(--text-color);
+    }
+
+    .place-card button {
+        grid-area: button;
+    }
+
+
+    .place-card img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+}

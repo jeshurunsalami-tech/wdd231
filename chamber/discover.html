@@ -6,16 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Discover the Lomé Chamber of Commerce, connect with local businesses, explore business opportunities, and grow your professional network in Togo.">
+        content="Discover Lomé, Togo, and explore its famous landmarks, cultural attractions, historical sites, local markets, and beautiful coastline.">
     <meta name="author" content="Jeshurun Salami">
 
-    <meta property="og:title" content="Chamber of Commerce | Home Page">
-    <meta property="og:description" content="Discover local businesses and organizations in our community.">
+    <meta property="og:title" content="Discover Lomé | Chamber of Commerce">
+    <meta property="og:description"
+        content="Explore the landmarks, cultural attractions, historical sites, and beautiful coastline of Lomé, Togo.">
     <meta property="og:image" content="https://jeshurunsalami-tech.github.io/wdd231/chamber/images/social-preview.jpg">
-    <meta property="og:url" content="https://jeshurunsalami-tech.github.io/wdd231/chamber/directory.html">
+    <meta property="og:url" content="https://jeshurunsalami-tech.github.io/wdd231/chamber/discover.html">
     <meta property="og:type" content="website">
 
-    <title>Home Page | Chamber of Commerce</title>
+    <title>Discover Lomé | Chamber of Commerce</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,9 +28,11 @@
 
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/larger.css">
 
     <script src="scripts/home.js" defer></script>
+    <script type="module" src="scripts/discover.js"></script>
 </head>
 
 <body>
@@ -54,9 +57,18 @@
     </header>
 
     <main>
+        <div class="discover">
+            <h1>Discover Lomé</h1>
+            <p>Explore the beautiful city of Lomé, discover its cultural heritage, historical landmarks, local markets,
+                and
+                important economic attractions.</p>
 
+            <div id="visit-message"></div>
+
+            <div id="places-container"></div>
+        </div>
     </main>
-    
+
     <footer>
         <div class="footer-content">
             <div class="contact-information">
