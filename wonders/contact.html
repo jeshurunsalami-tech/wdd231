@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact WONDERS to ask questions about our handmade products, request information, or get in touch with our family business.">
+    <meta name="author" content="Jeshurun Salami">
+
+    <meta property="og:title" content="Contact Us | WONDERS">
+    <meta property="og:description"
+        content="Get in touch with WONDERS for information about our handmade products and artisan creations.">
+    <meta property="og:image" content="images/social-preview.jpg">
+    <meta property="og:url" content="https://jeshurunsalami-tech.github.io/wdd231/wonders/contact.html">
+    <meta property="og:type" content="website">
+
+    <title>Contact Us | WONDERS - Handmade Creations</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@100;400&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital@0;1&family=Ubuntu&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <div class="logo">
+                <img src="images/logo.webp" alt="WONDERS logo">
+                <span>WONDERS</span>
+            </div>
+
+            <button id="menu-button" type="button">
+                ☰
+            </button>
+
+            <nav id="primary-navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+
+        <form action="form-action.html" method="get">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+            <fieldset>
+                <legend>What would you like to do?</legend>
+
+                <label for="product-information">
+                    <input type="checkbox" id="product-information" name="request" value="Product Information">
+                    Get information about our products
+                </label>
+
+                <label for="purchase">
+                    <input type="checkbox" id="purchase" name="request" value="Purchase">
+                    Purchase a product
+                </label>
+
+                <label for="custom-order">
+                    <input type="checkbox" id="custom-order" name="request" value="Custom Order">
+                    Request a custom-made product
+                </label>
+
+                <label for="delivery">
+                    <input type="checkbox" id="delivery" name="request" value="Delivery Information">
+                    Ask about delivery and payment
+                </label>
+
+                <label for="other">
+                    <input type="checkbox" id="other" name="request" value="Other">
+                    Other
+                </label>
+            </fieldset>
+
+            <label for="message">Your Message or Suggestions</label>
+            <textarea id="message" name="message"
+                placeholder="Ask a question, request a product, place an order, or share your suggestions."
+                required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact-information">
+                <p>WONDERS</p>
+
+                <address>
+                    <p>Kéridjanawé</p>
+                    <p>Lomé, Togo</p>
+                    <p>Email: jeshurunsalami@gmail.com</p>
+                    <p>Phone: +228 98 16 15 30</p>
+                </address>
+            </div>
+
+            <div class="social-media">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                    <img src="images/facebook-icon.svg" alt="Facebook Logo">
+                </a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                    <img src="images/instagram-icon.svg" alt="Instagram Logo">
+                </a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                    <img src="images/tiktok-icon.svg" alt="TikTok Logo">
+                </a>
+            </div>
+
+            <div class="development-information">
+                <p>
+                    &copy; <span id="current-year"></span>
+                    WONDERS. All rights reserved.
+                </p>
+
+                <p>
+                    Last Modification:
+                    <span id="last-modification"></span>
+                </p>
+
+                <p>
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        Project Demonstration Video
+                    </a>
+                </p>
+
+                <p>
+                    <a href="attributions.html">Attributions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
