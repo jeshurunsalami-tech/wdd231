@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Handmade Fabric Bag",
+        "image": "images/handmade-fabric-bag.webp",
+        "category": "Handbags",
+        "description": "A beautiful handmade handbag created with carefully selected fabric.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Handmade Crochet Bag",
+        "image": "images/handmade-crochet-bag.webp",
+        "category": "Handbags",
+        "description": "A unique handbag carefully handmade using crochet techniques.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Macramé Wall Hanging",
+        "image": "images/macrame-wall-hanging.webp",
+        "category": "Macramé",
+        "description": "A decorative wall hanging handmade using beautiful macramé patterns.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Macramé Plant Hanger",
+        "image": "images/macrame-plant-hanger.webp",
+        "category": "Macramé",
+        "description": "A handmade macramé hanger designed to display plants beautifully.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Traditional Tablecloth",
+        "image": "images/traditional-tablecloth.webp",
+        "category": "Tablecloths",
+        "description": "A handmade tablecloth featuring beautiful traditional fabric.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Decorative Tablecloth",
+        "image": "images/decorative-tablecloth.webp",
+        "category": "Tablecloths",
+        "description": "A decorative handmade tablecloth created with attention to detail.",
+        "price": "Price on request"
+    },
+    {
+        "name": "African Print Tie",
+        "image": "images/african-print-tie.webp",
+        "category": "Ties",
+        "description": "A unique handmade tie created using traditional African fabric.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Classic Fabric Tie",
+        "image": "images/classic-fabric-tie.webp",
+        "category": "Ties",
+        "description": "A handmade fabric tie with a simple and elegant design.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Custom Sewing Outfit",
+        "image": "images/custom-sewing-outfit.webp",
+        "category": "Sewing",
+        "description": "A custom-made sewing creation carefully prepared with attention to detail.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Handmade Fabric Accessory",
+        "image": "images/handmade-fabric-accessory.webp",
+        "category": "Sewing",
+        "description": "A creative fabric accessory made through handmade sewing.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Handmade Decorative Basket",
+        "image": "images/handmade-decorative-basket.webp",
+        "category": "Handmade Crafts",
+        "description": "A decorative handmade basket showcasing creativity and craftsmanship.",
+        "price": "Price on request"
+    },
+    {
+        "name": "Handmade Decorative Item",
+        "image": "images/handmade-decorative-item.webp",
+        "category": "Handmade Crafts",
+        "description": "A unique handmade decorative creation made with care and creativity.",
+        "price": "Price on request"
+    }
+]
