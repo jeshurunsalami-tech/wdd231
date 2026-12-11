@@ -203,7 +203,7 @@ const closeDialog = document.querySelector("#close-dialog");
 
 async function showCategoryProducts(categoryName) {
     try {
-        const response = await fetch("../data/products.json");
+        const response = await fetch("data/products.json");
 
         if (!response.ok) {
             throw new Error("Unable to load the products.");

@@ -23,6 +23,13 @@
         rel="stylesheet">
 
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script type="module" src="scripts/wonders.js"></script>
 </head>
 
 <body>
@@ -30,7 +37,7 @@
         <div class="header-container">
 
             <div class="logo">
-                <img src="images/logo.webp" alt="WONDERS logo">
+                <img src="images/wonders-logo.svg" alt="WONDERS logo">
                 <span>WONDERS</span>
             </div>
 
@@ -50,52 +57,54 @@
     </header>
 
     <main>
-        <h1>Our Products</h1>
-    
-        <section class="products-introduction">
-            <p>
-                Discover the handmade creations of WONDERS.
-                Each product is carefully crafted with creativity,
-                passion, and attention to detail.
-            </p>
-        </section>
-    
-        <section class="products-section">
-            <div id="products-container"></div>
-        </section>
-    
-        <dialog id="product-dialog">
-            <div class="dialog-content">
-                <button id="close-dialog" type="button">❌</button>
-    
-                <div id="dialog-product-information"></div>
-            </div>
-        </dialog>
-    
-        <section class="contact-call-to-action">
-            <div class="call-to-action-image">
-                <img src="" alt="Handmade creations from WONDERS">
-            </div>
-    
-            <div class="call-to-action-content">
-                <h2>Have a Special Request?</h2>
-    
+        <div class="products">
+            <h1>Our Products</h1>
+
+            <section class="products-introduction">
                 <p>
-                    Looking for a unique handmade product or want
-                    something made just for you? Get in touch with us.
-                    We'd love to hear from you!
+                    Discover the handmade creations of WONDERS.
+                    Each product is carefully crafted with creativity,
+                    passion, and attention to detail.
                 </p>
-    
-                <a href="contact.html">Contact Us</a>
-            </div>
-        </section>
+            </section>
+
+            <section class="products-section">
+                <div id="products-container"></div>
+            </section>
+
+            <dialog id="product-dialog">
+                <div class="dialog-content">
+                    <button id="close-dialog" type="button">❌</button>
+
+                    <div id="dialog-product-information"></div>
+                </div>
+            </dialog>
+
+            <section class="contact-call-to-action">
+                <div class="call-to-action-image">
+                    <img src="" alt="Handmade creations from WONDERS">
+                </div>
+
+                <div class="call-to-action-content">
+                    <h2>Have a Special Request?</h2>
+
+                    <p>
+                        Looking for a unique handmade product or want
+                        something made just for you? Get in touch with us.
+                        We'd love to hear from you!
+                    </p>
+
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer>
         <div class="footer-content">
             <div class="contact-information">
                 <p>WONDERS</p>
-    
+
                 <address>
                     <p>Kéridjanawé</p>
                     <p>Lomé, Togo</p>
@@ -103,38 +112,38 @@
                     <p>Phone: +228 98 16 15 30</p>
                 </address>
             </div>
-    
+
             <div class="social-media">
                 <a href="#" target="_blank" rel="noopener noreferrer">
                     <img src="images/facebook-icon.svg" alt="Facebook Logo">
                 </a>
-    
+
                 <a href="#" target="_blank" rel="noopener noreferrer">
                     <img src="images/instagram-icon.svg" alt="Instagram Logo">
                 </a>
-    
+
                 <a href="#" target="_blank" rel="noopener noreferrer">
                     <img src="images/tiktok-icon.svg" alt="TikTok Logo">
                 </a>
             </div>
-    
+
             <div class="development-information">
                 <p>
                     &copy; <span id="current-year"></span>
                     WONDERS. All rights reserved.
                 </p>
-    
+
                 <p>
                     Last Modification:
                     <span id="last-modification"></span>
                 </p>
-    
+
                 <p>
                     <a href="#" target="_blank" rel="noopener noreferrer">
                         Project Demonstration Video
                     </a>
                 </p>
-    
+
                 <p>
                     <a href="attributions.html">Attributions</a>
                 </p>
