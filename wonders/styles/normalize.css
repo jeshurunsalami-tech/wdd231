@@ -1,0 +1,52 @@
+:root {
+    --primary-color: #4A3025;
+    --secondary-color: #F5EFE6;
+    --accent-color: #B86F50;
+
+    --heading-font: "Ubuntu", sans-serif;
+    --body-font: "Nunito Sans", sans-serif;
+
+    --heading-text-color: #2B1B15;
+    --body-text-color: #33231D;
+}
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    line-height: 1.5;
+    color: var(--body-text-color);
+    background-color: var(--secondary-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font);
+    line-height: 1.2;
+    color: var(--heading-text-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}

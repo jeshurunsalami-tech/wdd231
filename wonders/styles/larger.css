@@ -1,0 +1,426 @@
+@media screen and (min-width: 650px) {
+
+    /* Header */
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        color: var(--secondary-color);
+        background-color: var(--primary-color);
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .logo span {
+        font-size: 1.8rem;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    /* Navigation */
+    #primary-navigation {
+        display: block;
+    }
+
+    #primary-navigation ul {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        list-style: none;
+    }
+
+    #primary-navigation a {
+        display: block;
+        padding: 12px 18px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    #primary-navigation a:hover,
+    #primary-navigation a.active {
+        background-color: var(--accent-color);
+        color: white;
+    }
+
+    /* Main */
+    .main-container {
+        padding: 30px 40px;
+    }
+
+    .hero-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding: 30px 0;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        margin-bottom: 20px;
+    }
+
+    .hero-content p {
+        margin-bottom: 15px;
+    }
+
+    .hero-content a {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 12px 22px;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        border-radius: 5px;
+    }
+
+    .hero-content a:hover {
+        background-color: var(--accent-color);
+    }
+
+    .about-section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        margin-bottom: 20px;
+    }
+
+    .about-content h3 {
+        margin: 25px 0 10px;
+    }
+
+    .activities-section {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .activities-section>p {
+        margin: 15px 0 30px;
+    }
+
+    .activities-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .activities-content>div {
+        padding: 25px;
+        background-color: white;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .activities-content h3 {
+        margin-bottom: 12px;
+    }
+
+    .weather-section {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .weather-section h2 {
+        margin-bottom: 25px;
+    }
+
+    #current-weather {
+        margin-bottom: 20px;
+        padding: 20px;
+        background-color: white;
+        border-radius: 10px;
+    }
+
+    #weather-forecast {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    #weather-forecast p {
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+    }
+
+    .contact-call-to-action {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding: 50px 20px;
+    }
+
+    .call-to-action-image img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .call-to-action-content {
+        padding: 20px;
+    }
+
+    .call-to-action-content h2 {
+        margin-bottom: 20px;
+    }
+
+    .call-to-action-content p {
+        margin-bottom: 20px;
+    }
+
+    .call-to-action-content a {
+        display: inline-block;
+        padding: 12px 22px;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        border-radius: 5px;
+    }
+
+    .call-to-action-content a:hover {
+        background-color: var(--accent-color);
+    }
+
+    /* Footer */
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        justify-items: center;
+        gap: 30px;
+        padding: 30px 40px;
+        color: var(--secondary-color);
+        background-color: var(--primary-color);
+    }
+
+    .contact-information {
+        text-align: center;
+    }
+
+    .contact-information>p {
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+
+    .social-media {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .social-media img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .development-information {
+        text-align: center;
+    }
+
+
+
+    /*================
+        Contact Page
+    ================*/
+
+    /* Main */
+    main {
+        padding: 50px 40px;
+    }
+
+    h1 {
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 35px;
+        background-color: white;
+        border-radius: 10px;
+    }
+
+    form>label {
+        margin-top: 10px;
+        font-weight: bold;
+        color: var(--heading-text-color);
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-family: var(--body-font);
+        font-size: 1rem;
+        color: var(--body-text-color);
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+        outline: 2px solid var(--accent-color);
+        border-color: var(--accent-color);
+    }
+
+    main fieldset {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin: 15px 0;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+
+    legend {
+        padding: 0 10px;
+        font-weight: bold;
+        color: var(--heading-text-color);
+    }
+
+    fieldset label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--primary-color);
+    }
+
+    textarea {
+        min-height: 180px;
+        resize: none;
+    }
+
+    button[type="submit"] {
+        align-self: center;
+        margin-top: 15px;
+        padding: 12px 35px;
+        border: none;
+        border-radius: 5px;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-size: 1rem;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+        background-color: var(--accent-color);
+    }
+
+
+
+    /*=======================
+        Form Action Page
+    =======================*/
+
+    /* Main */
+    main {
+        padding: 60px 40px;
+    }
+
+    .form-confirmation {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 40px;
+        background-color: white;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .form-confirmation h1 {
+        margin-bottom: 20px;
+        font-family: var(--heading-font);
+        color: var(--heading-text-color);
+    }
+
+    .form-confirmation h2 {
+        margin: 30px 0 20px;
+        font-family: var(--heading-font);
+        color: var(--heading-text-color);
+    }
+
+    .form-confirmation p {
+        margin-bottom: 15px;
+        font-family: var(--body-font);
+        color: var(--body-text-color);
+    }
+
+    .submitted-information {
+        margin: 25px 0;
+        padding: 25px;
+        background-color: var(--secondary-color);
+        border-radius: 8px;
+        text-align: left;
+    }
+
+    .submitted-information p {
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #ccc;
+        overflow-wrap: anywhere;
+    }
+
+    .submitted-information p:last-child {
+        margin-bottom: 0;
+        border-bottom: none;
+    }
+
+    .submitted-information span {
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+
+    .form-confirmation>a {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 25px;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-family: var(--body-font);
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+    }
+
+    .form-confirmation>a:hover {
+        background-color: var(--accent-color);
+    }
+}
