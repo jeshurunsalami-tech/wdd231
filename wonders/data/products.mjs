@@ -26,7 +26,7 @@ export const categories = [
     },
     {
         name: "Handmade Crafts",
-        image: "images/handmade-crafts.webp",
+        image: "images/handmade-craft.webp",
         description: "Unique handmade creations that showcase creativity and craftsmanship."
     }
 ];

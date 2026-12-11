@@ -14,17 +14,17 @@
         "price": "Price on request"
     },
     {
-        "name": "Macramé Wall Hanging",
-        "image": "images/macrame-wall-hanging.webp",
+        "name": "Simple Macramé Bag",
+        "image": "images/simple-bag.webp",
         "category": "Macramé",
-        "description": "A decorative wall hanging handmade using beautiful macramé patterns.",
+        "description": "A simple handmade macramé bag crafted with care and creativity.",
         "price": "Price on request"
     },
     {
-        "name": "Macramé Plant Hanger",
-        "image": "images/macrame-plant-hanger.webp",
+        "name": "Diamond Pattern Macramé Bag",
+        "image": "images/Diamond-Bag.webp",
         "category": "Macramé",
-        "description": "A handmade macramé hanger designed to display plants beautifully.",
+        "description": "A handmade macramé bag featuring a beautiful diamond-shaped design.",
         "price": "Price on request"
     },
     {
@@ -43,44 +43,44 @@
     },
     {
         "name": "African Print Tie",
-        "image": "images/african-print-tie.webp",
+        "image": "images/african-tie.webp",
         "category": "Ties",
         "description": "A unique handmade tie created using traditional African fabric.",
         "price": "Price on request"
     },
     {
         "name": "Classic Fabric Tie",
-        "image": "images/classic-fabric-tie.webp",
+        "image": "images/classic-tie.webp",
         "category": "Ties",
         "description": "A handmade fabric tie with a simple and elegant design.",
         "price": "Price on request"
     },
     {
         "name": "Custom Sewing Outfit",
-        "image": "images/custom-sewing-outfit.webp",
+        "image": "images/custom-sewing.webp",
         "category": "Sewing",
         "description": "A custom-made sewing creation carefully prepared with attention to detail.",
         "price": "Price on request"
     },
     {
         "name": "Handmade Fabric Accessory",
-        "image": "images/handmade-fabric-accessory.webp",
+        "image": "images/handmade-accessory.webp",
         "category": "Sewing",
         "description": "A creative fabric accessory made through handmade sewing.",
         "price": "Price on request"
     },
     {
-        "name": "Handmade Decorative Basket",
-        "image": "images/handmade-decorative-basket.webp",
+        "name": "Keychain",
+        "image": "images/keychain.webp",
         "category": "Handmade Crafts",
-        "description": "A decorative handmade basket showcasing creativity and craftsmanship.",
+        "description": "A handmade keychain designed to be a simple and beautiful everyday accessory.",
         "price": "Price on request"
     },
     {
-        "name": "Handmade Decorative Item",
-        "image": "images/handmade-decorative-item.webp",
+        "name": "Book Pouch",
+        "image": "images/book-pouch.webp",
         "category": "Handmade Crafts",
-        "description": "A unique handmade decorative creation made with care and creativity.",
+        "description": "A handmade fabric pouch designed to protect and carry books.",
         "price": "Price on request"
     }
 ]
