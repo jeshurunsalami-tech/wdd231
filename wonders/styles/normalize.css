@@ -2,12 +2,10 @@
     --primary-color: #4A3025;
     --secondary-color: #F5EFE6;
     --accent-color: #B86F50;
-
-    --heading-font: "Ubuntu", sans-serif;
-    --body-font: "Nunito Sans", sans-serif;
-
     --heading-text-color: #2B1B15;
     --body-text-color: #33231D;
+    --heading-font: "Ubuntu", sans-serif;
+    --body-font: "Barlow", sans-serif;
 }
 
 /* General Styles */
